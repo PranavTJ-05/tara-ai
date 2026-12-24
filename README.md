@@ -31,9 +31,12 @@ Most chatbots are built once for one business. This project separates **what the
 The shipped configuration is a **medical information assistant**. Replace one file and a folder of documents, and the same code serves a law firm, a dental practice or a support desk.
 
 ## Video walkthrough
-> 🎬 **Coming soon.** A full walkthrough of the voice mode, document upload and website embed will be added here.
 
-<!-- Replace this block with the video link or an embedded thumbnail once it is recorded. -->
+[![Watch Tara’s 45-second architecture walkthrough](docs/video/Tara.jpg)](https://github.com/PranavTJ-05/tara-ai/raw/refs/heads/main/docs/video/Tara.mp4)
+
+[▶ Watch the 45-second walkthrough](https://github.com/PranavTJ-05/tara-ai/raw/refs/heads/main/docs/video/Tara.mp4) · [Download the MP4](docs/video/Tara.mp4?raw=true)
+
+Follow a visitor’s question about a website timeline through Tara’s shared voice and chat pipeline. See how studio guidelines shape the answer, where optional document search fits in, and what Tara checks before replying.
 
 ## Features
 | | |
