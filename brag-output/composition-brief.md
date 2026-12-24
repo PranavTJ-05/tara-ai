@@ -1,0 +1,3 @@
+# Follow the question
+LOOK — Newsreader italics over spruce #0a2f2c, glowing #8cf3d6 contour lines, #ecd48f highlights, Figtree labels, paper #fafbfa with #0f1f1e ink. Match frontend/app/globals.css.
+Render brag.mp4 at 1080p30 following brag-plan.md. Enlarge the voice dock and isolate the signal with animated paths and a continuous procedural orb. Use “Listening… Speak anytime” from Chat.tsx. Source the estimate from knowledge/knowledge.md section 5 and routing from backend/app/pipeline.py. Distinguish the optional hybrid path from prompt mode. Original music.wav with integrated percussion, no narration.
